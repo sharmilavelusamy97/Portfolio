@@ -1,0 +1,188 @@
+{
+  "name": "Stylish VA Portfolio Template",
+  "type": "page",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "background_image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7",
+      "headline": "How to Streamline Your Back-End Like a Pro with a VA!",
+      "subheadline": "Making Your Business Run Smoother than Your Morning Coffee!",
+      "cta": {
+        "text": "Work With Me",
+        "link": "#contact"
+      }
+    },
+    {
+      "id": "trust",
+      "type": "grid",
+      "headline": "What Sets Me Apart",
+      "items": [
+        "Reliable Partner",
+        "Timely Delivery",
+        "Professional Integrity",
+        "Confidentiality Guaranteed",
+        "Proactive Support",
+        "Detail-Oriented",
+        "Trustworthy Service",
+        "Efficient Workflow",
+        "Clear Communication",
+        "Growth Mindset",
+        "Organized Systems",
+        "Responsive Assistance",
+        "Discreet Handling",
+        "Collaborative Spirit"
+      ]
+    },
+    {
+      "id": "problem_solution",
+      "type": "content",
+      "headline": "Is Admin Work Holding Back Your Business Ambitions?",
+      "body": "If you're spending your best hours answering emails, chasing invoices, or juggling calendars... you're not leading, you're surviving. Your inbox is a mess...",
+      "cta": {
+        "text": "Discover the Freedom Formula",
+        "link": "#services"
+      }
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "headline": "From Burnout to Balance... and How It Can Help You Too!",
+      "subheadline": "I quit a stable, high-paying job not because I had to... but because I knew there was a smarter, saner way to succeed.",
+      "image": "https://images.unsplash.com/photo-1607746882042-944635dfe10e",
+      "body": "I\u2019m Sharmila Velusamy... a Virtual Assistant with corporate-level experience to support freedom-focused entrepreneurs. Based in the UK and working with high-level entrepreneurs across the US & UK who demand reliability, efficiency, and zero drama.",
+      "cta": {
+        "text": "Let\u2019s Work Together",
+        "link": "#contact"
+      }
+    },
+    {
+      "id": "transformation",
+      "type": "table",
+      "headline": "From Chaos to Clarity",
+      "subheadline": "The Virtual Assistant Shift That Turns Daily Stress Into Strategic Growth",
+      "before_after": {
+        "before": [
+          "Inbox overflowing with unread messages",
+          "80% of your time spent on low-value admin",
+          "Constantly double-booked, rescheduling calls",
+          "Trust issues with unreliable freelancers",
+          "Mental fatigue, decision overwhelm",
+          "You do everything yourself"
+        ],
+        "after": [
+          "Inbox sorted, 95% handled without you",
+          "Focused on sales, growth, client experience",
+          "Calendar optimized, reminders sent, zero chaos",
+          "Reliable, proactive partner who gets it done",
+          "Systems in place, structure restored, peace of mind",
+          "You only do what grows your business"
+        ]
+      },
+      "cta": {
+        "text": "Create Your 'After' Story",
+        "link": "#contact"
+      }
+    },
+    {
+      "id": "onboarding",
+      "type": "content",
+      "headline": "Effortless Onboarding. Seamless Support.",
+      "body": "You hand it off once ... and watch it get done better than you imagined. No complicated software. No back-and-forth headaches. No training manuals.",
+      "bullet_points": [
+        "One simple handoff: Just share your needs, and I run with it.",
+        "Custom setup: I adapt to your tools and preferences.",
+        "Proactive execution: I anticipate, act, and update.",
+        "Feedback-friendly: Regular check-ins and real-time reports.",
+        "Flexible rhythm: You pick the pace."
+      ],
+      "cta": {
+        "text": "Hire Me Today",
+        "link": "#contact"
+      }
+    },
+    {
+      "id": "testimonials",
+      "type": "testimonials",
+      "headline": "Client Love",
+      "items": [
+        {
+          "name": "Client Name",
+          "text": "Amazing support that saved me 15+ hours weekly!",
+          "image": "https://images.unsplash.com/photo-1603415526960-f7e0328c63b1"
+        },
+        {
+          "name": "Client Name",
+          "text": "Reliable, efficient, and proactive. Exactly what I needed.",
+          "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e"
+        }
+      ]
+    },
+    {
+      "id": "final_cta",
+      "type": "banner",
+      "headline": "Want to Feel 10x Lighter This Week?",
+      "subheadline": "This is where the overwhelm ends. And your upgraded business begins.",
+      "cta": {
+        "text": "Book a Free Call",
+        "link": "#contact"
+      }
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "headline": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "I\u2019ve worked with VAs before... It didn't go well. How are you different?",
+          "a": "Because I don\u2019t disappear... I\u2019m a proactive partner who saves you time."
+        },
+        {
+          "q": "What kinds of tasks can you help me with?",
+          "a": "Inbox management, social media, CRM updates, research, data entry, and more."
+        },
+        {
+          "q": "Do I have to train you?",
+          "a": "No, I come trained and ready to roll. I learn your systems fast."
+        },
+        {
+          "q": "Is my business info safe with you?",
+          "a": "Yes. I treat your business like a locked vault. Confidentiality is non-negotiable."
+        },
+        {
+          "q": "What industries have you worked with?",
+          "a": "Coaches, consultants, agency owners, startups, and execs."
+        },
+        {
+          "q": "How soon can we get started?",
+          "a": "Within 24\u201348 hours of our discussion."
+        },
+        {
+          "q": "What\u2019s the commitment? Can I try it first?",
+          "a": "Yes. Start with a trial month or project. No lock-ins."
+        },
+        {
+          "q": "Will I have to check your work constantly?",
+          "a": "Nope. I\u2019m detail-obsessed and proactive with updates."
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "links": [
+        "About",
+        "Services",
+        "Portfolio",
+        "Contact",
+        "Privacy Policy"
+      ],
+      "socials": [
+        "linkedin",
+        "facebook",
+        "instagram"
+      ],
+      "copyright": "\u00a9 2025 Sharmila Velusamy. All Rights Reserved."
+    }
+  ]
+}
